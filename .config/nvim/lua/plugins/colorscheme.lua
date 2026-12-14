@@ -1,18 +1,15 @@
 return {
     -- Color Scheme
     {
-        'folke/tokyonight.nvim',
+        'rebelot/kanagawa.nvim',
         lazy = false,
         priority = 1000,
-        init = function()
-            vim.cmd.colorscheme 'tokyonight'
+        config = function(_, opts)
+            require('kanagawa').setup(opts)
+            vim.cmd.colorscheme 'kanagawa-wave'
         end,
         opts = {
             -- transparent = true,
-            -- styles = {
-            --     sidebars = 'transparent',
-            --     floats = 'transparent',
-            -- },
         },
     },
 }

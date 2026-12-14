@@ -1,8 +1,8 @@
-# swaylock — Nord, Nordic minimal (greyscale + frost accent)
+# swaylock — Glass (palette in ~/.config/sway/config.d/00-vars.conf)
 # 文件: man 5 swaylock
 
 # 背景(與桌布同色,純色);要圖片就改成 image=/path/to.jpg
-color=2e3440
+color=1c1f26
 
 # 空白密碼按 Enter 不送出驗證(不會算一次錯誤)
 ignore-empty-password
@@ -18,38 +18,38 @@ indicator-thickness=4
 indicator-caps-lock
 
 # 字體
-font=BlexMono Nerd Font
+font=Inter
 font-size=24
 
-# ── 顏色 (Nord) ──
+# ── 顏色 ──
 # 一般狀態
-inside-color=2e3440CC
-ring-color=4c566a
+inside-color=1c1f26CC
+ring-color=3a3f4b
 line-color=00000000
-text-color=d8dee9
+text-color=e6e9ef
 separator-color=00000000
 
 # 輸入按鍵高亮
-key-hl-color=88c0d0
-bs-hl-color=bf616a
+key-hl-color=8aadf4
+bs-hl-color=ed8796
 
 # 清空(backspace 清掉)
-inside-clear-color=2e3440CC
-ring-clear-color=ebcb8b
-text-clear-color=ebcb8b
+inside-clear-color=1c1f26CC
+ring-clear-color=9aa3b2
+text-clear-color=9aa3b2
 
 # 驗證中
-inside-ver-color=2e3440CC
-ring-ver-color=a3be8c
-text-ver-color=a3be8c
+inside-ver-color=1c1f26CC
+ring-ver-color=e6e9ef
+text-ver-color=e6e9ef
 
 # 密碼錯誤
-inside-wrong-color=2e3440CC
-ring-wrong-color=bf616a
-text-wrong-color=bf616a
+inside-wrong-color=1c1f26CC
+ring-wrong-color=ed8796
+text-wrong-color=ed8796
 
 # Caps Lock
-inside-caps-lock-color=2e3440CC
-ring-caps-lock-color=d08770
-caps-lock-key-hl-color=d08770
-caps-lock-bs-hl-color=bf616a
+inside-caps-lock-color=1c1f26CC
+ring-caps-lock-color=8aadf4
+caps-lock-key-hl-color=8aadf4
+caps-lock-bs-hl-color=ed8796
